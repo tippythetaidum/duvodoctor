@@ -1,8 +1,26 @@
 {
-	"latest_build": 55,
-	"seen": "2026-11-24",
-	"source": "https://forum.luduvo.com/t/6648",
+	"latest_build": 58,
+	"seen": "2026-12-03",
+	"source": "https://forum.luduvo.com/t/6921",
 	"release_notes": [
+		{
+			"build": 58,
+			"title": "Luduvo 58 Script API 58, Luau LSP, skinned accessories",
+			"url": "https://forum.luduvo.com/t/6921",
+			"date": "2026-12-03"
+		},
+		{
+			"build": 57,
+			"title": "Luduvo 57 Custom cameras, cached materials, legacy script fixes",
+			"url": "https://forum.luduvo.com/t/6920",
+			"date": "2026-12-03"
+		},
+		{
+			"build": 56,
+			"title": "Luduvo 56 Legacy Bugfixes",
+			"url": "https://forum.luduvo.com/t/6919",
+			"date": "2026-12-03"
+		},
 		{
 			"build": 55,
 			"title": "Luduvo 55 Changelog",
@@ -14,24 +32,6 @@
 			"title": "Luduvo 54 Changelog",
 			"url": "https://forum.luduvo.com/t/6634",
 			"date": "2026-11-24"
-		},
-		{
-			"build": 53,
-			"title": "Luduvo 53 Changelog",
-			"url": "https://forum.luduvo.com/t/6633",
-			"date": "2026-11-24"
-		},
-		{
-			"build": 52,
-			"title": "Luduvo 52 Update",
-			"url": "https://forum.luduvo.com/t/5842",
-			"date": "2026-11-05"
-		},
-		{
-			"build": 50,
-			"title": "Luduvo 50 Chat bubbles, teams, SurfaceGui",
-			"url": "https://forum.luduvo.com/t/5224",
-			"date": "2026-10-17"
 		}
 	]
 }
